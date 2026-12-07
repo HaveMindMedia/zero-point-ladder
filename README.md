@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindMedia/mirror-primes/zero-point-ladder](https://github.com/HaveMindMedia/mirror-primes/tree/main/zero-point-ladder), with its full history. This copy is archived and read-only.
+
 # The prime law of the zero-point ladder
 
 Turaq Rayn-McLean (Jason Weldon Ray)
